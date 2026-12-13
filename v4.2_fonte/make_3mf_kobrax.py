@@ -98,6 +98,10 @@ for m in re.finditer(r'<object id="(\d+)">\s*<metadata key="name" value="([^"]+)
     obj_of[m.group(2)] = m.group(1)
 assert all(f in obj_of for f in files), obj_of
 
+# cabecalho nativo da placa (traz filament_map_mode e filament_maps; sem eles o Slicer Next trava ao fatiar)
+plate_head = re.search(r"  <plate>\n(.*?)    <model_instance>", cfg, re.S).group(1)
+plate_head = re.sub(r'\s*<metadata key="(plater_id|plater_name|locked|thumbnail_file|gcode_file)" value="[^"]*"/>', "", plate_head)
+plate_head = plate_head.strip("\n") + "\n" if plate_head.strip() else ""
 plates_xml, ident = [], 200
 for pi, (pname, parts) in enumerate(PLATES):
     inst = []
@@ -117,8 +121,10 @@ for pi, (pname, parts) in enumerate(PLATES):
         inst.append(f'    <model_instance>\n      <metadata key="object_id" value="{oid}"/>\n'
                     f'      <metadata key="instance_id" value="0"/>\n      <metadata key="identify_id" value="{ident}"/>\n'
                     f'    </model_instance>\n')
+    # nome da placa vazio: com nome, a linha de comando do Slicer Next 2.0.0.7 trava ao abrir o projeto
     plates_xml.append(f'  <plate>\n    <metadata key="plater_id" value="{pi + 1}"/>\n'
-                      f'    <metadata key="plater_name" value="{esc(pname)}"/>\n    <metadata key="locked" value="false"/>\n'
+                      f'    <metadata key="plater_name" value=""/>\n    <metadata key="locked" value="false"/>\n'
+                      + plate_head +
                       f'    <metadata key="thumbnail_file" value="Metadata/plate_{pi + 1}.png"/>\n' + "".join(inst) + "  </plate>\n")
 cfg = re.sub(r"\s*<plate>.*?</plate>", "", cfg, flags=re.S)
 cfg = cfg.replace("  <assemble>", "".join(plates_xml) + "  <assemble>") if "<assemble>" in cfg else cfg.replace("</config>", "".join(plates_xml) + "</config>")

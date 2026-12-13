@@ -1,0 +1,75 @@
+{
+  "placas": [
+    {
+      "placa": 1,
+      "nome": "Placa 1 - Cabeca",
+      "pecas": [
+        "03a Cabeca frente (rosto para cima)",
+        "03b Cabeca tras (nuca para cima)"
+      ],
+      "gcode": "AncientMariner_v4.2_KobraX_placa1.gcode",
+      "total layer number": 378.0,
+      "max_z_height": 45.56,
+      "filamento_g": 90.79,
+      "tempo": "8h 3m 57s"
+    },
+    {
+      "placa": 2,
+      "nome": "Placa 2 - Corpo, base e cavilhas",
+      "pecas": [
+        "01 Base rochosa",
+        "02 Corpo, corda e albatroz",
+        "04 Cavilhas x4"
+      ],
+      "gcode": "AncientMariner_v4.2_KobraX_placa2.gcode",
+      "total layer number": 656.0,
+      "max_z_height": 78.8,
+      "filamento_g": 59.76,
+      "tempo": "5h 49m 36s"
+    }
+  ],
+  "perfil": {
+    "impressora": "Anycubic Kobra X 0.4 nozzle",
+    "processo": "0.12mm High Quality @Anycubic Kobra X 0.4 nozzle",
+    "filamento": [
+      "Anycubic PLA Matte @Anycubic Kobra X 0.4 nozzle"
+    ],
+    "mudancas_globais": {
+      "wall_loops": "3",
+      "sparse_infill_pattern": "gyroid",
+      "seam_position": "back"
+    }
+  },
+  "por_peca": {
+    "03a Cabeca frente (rosto para cima)": {
+      "enable_support": "1",
+      "support_type": "tree(auto)",
+      "support_on_build_plate_only": "0",
+      "support_threshold_angle": "30"
+    },
+    "03b Cabeca tras (nuca para cima)": {
+      "enable_support": "1",
+      "support_type": "tree(auto)",
+      "support_on_build_plate_only": "0",
+      "support_threshold_angle": "30"
+    },
+    "01 Base rochosa": {
+      "enable_support": "0",
+      "sparse_infill_density": "20%"
+    },
+    "02 Corpo, corda e albatroz": {
+      "enable_support": "1",
+      "support_type": "tree(auto)",
+      "support_on_build_plate_only": "0",
+      "support_threshold_angle": "30",
+      "brim_type": "outer_only",
+      "brim_width": "5"
+    },
+    "04 Cavilhas x4": {
+      "enable_support": "0",
+      "sparse_infill_density": "100%",
+      "wall_loops": "4"
+    }
+  },
+  "slicer": "AnycubicSlicerNext 2.0.0.7"
+}
