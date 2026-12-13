@@ -1,0 +1,622 @@
+{
+  "fonte": "AncientMariner_v10.glb",
+  "versao": "3.1 FDM",
+  "parametros": {
+    "floor_trim": 0.8,
+    "target_tris": 2000000,
+    "neck_z": 84.0,
+    "neck_region": [
+      -16,
+      13,
+      -16,
+      7
+    ],
+    "neck_pin": [
+      -1.2,
+      -4.4
+    ],
+    "neck_pin_r": 4.5,
+    "neck_pin_h": 8.0,
+    "neck_pin_root": 4.0,
+    "neck_flat": 3.3,
+    "feet_z": 13.2,
+    "feet_regions": [
+      [
+        1,
+        25,
+        -23,
+        9
+      ],
+      [
+        -32,
+        -9,
+        -24,
+        7
+      ]
+    ],
+    "foot_pins": [
+      [
+        11.5,
+        -4.5
+      ],
+      [
+        -18.0,
+        -6.0
+      ]
+    ],
+    "foot_pin_r": 2.5,
+    "foot_pin_h": 5.0,
+    "foot_pin_root": 2.0,
+    "clear": 0.3,
+    "head_split_y": 10.0,
+    "dowel_r": 2.0,
+    "dowel_len": 10.0,
+    "dowel_clear": 0.25,
+    "dowel_n": 3,
+    "dowel_margin": 1.6,
+    "dowel_flat": 0.4
+  },
+  "lacos_de_corte": {
+    "pescoco": [
+      {
+        "centro": [
+          -3.3,
+          15.7
+        ],
+        "bbox": [
+          -39.7,
+          37.7,
+          0.0,
+          32.1
+        ],
+        "arestas": 2772,
+        "cortado": false
+      },
+      {
+        "centro": [
+          4.1,
+          -25.1
+        ],
+        "bbox": [
+          -14.0,
+          19.5,
+          -32.5,
+          -15.4
+        ],
+        "arestas": 1373,
+        "cortado": false
+      },
+      {
+        "centro": [
+          34.2,
+          1.4
+        ],
+        "bbox": [
+          30.0,
+          37.9,
+          -3.4,
+          5.8
+        ],
+        "arestas": 290,
+        "cortado": false
+      },
+      {
+        "centro": [
+          -0.6,
+          -3.6
+        ],
+        "bbox": [
+          -15.1,
+          12.1,
+          -14.4,
+          6.0
+        ],
+        "arestas": 857,
+        "cortado": true
+      },
+      {
+        "centro": [
+          -13.9,
+          -22.7
+        ],
+        "bbox": [
+          -15.7,
+          -12.1,
+          -25.2,
+          -20.6
+        ],
+        "arestas": 113,
+        "cortado": false
+      },
+      {
+        "centro": [
+          -16.7,
+          -21.0
+        ],
+        "bbox": [
+          -18.8,
+          -14.7,
+          -23.9,
+          -18.1
+        ],
+        "arestas": 133,
+        "cortado": false
+      },
+      {
+        "centro": [
+          -19.2,
+          -18.5
+        ],
+        "bbox": [
+          -21.2,
+          -17.1,
+          -21.4,
+          -15.8
+        ],
+        "arestas": 131,
+        "cortado": false
+      },
+      {
+        "centro": [
+          -20.5,
+          -16.2
+        ],
+        "bbox": [
+          -20.5,
+          -20.4,
+          -16.3,
+          -16.2
+        ],
+        "arestas": 4,
+        "cortado": false
+      }
+    ],
+    "pes": [
+      {
+        "centro": [
+          6.1,
+          -30.0
+        ],
+        "bbox": [
+          3.9,
+          8.1,
+          -31.4,
+          -28.4
+        ],
+        "arestas": 87,
+        "cortado": false
+      },
+      {
+        "centro": [
+          14.4,
+          -9.2
+        ],
+        "bbox": [
+          1.7,
+          24.7,
+          -21.9,
+          8.3
+        ],
+        "arestas": 580,
+        "cortado": true
+      },
+      {
+        "centro": [
+          7.3,
+          18.4
+        ],
+        "bbox": [
+          2.9,
+          11.2,
+          13.5,
+          21.2
+        ],
+        "arestas": 168,
+        "cortado": false
+      },
+      {
+        "centro": [
+          8.3,
+          -32.5
+        ],
+        "bbox": [
+          7.4,
+          9.1,
+          -32.9,
+          -31.8
+        ],
+        "arestas": 36,
+        "cortado": false
+      },
+      {
+        "centro": [
+          -4.7,
+          22.7
+        ],
+        "bbox": [
+          -6.6,
+          -2.6,
+          21.9,
+          23.5
+        ],
+        "arestas": 58,
+        "cortado": false
+      },
+      {
+        "centro": [
+          -5.0,
+          -14.0
+        ],
+        "bbox": [
+          -7.4,
+          -3.1,
+          -16.4,
+          -11.0
+        ],
+        "arestas": 121,
+        "cortado": false
+      },
+      {
+        "centro": [
+          -20.7,
+          -11.3
+        ],
+        "bbox": [
+          -31.3,
+          -9.0,
+          -23.0,
+          5.9
+        ],
+        "arestas": 656,
+        "cortado": true
+      },
+      {
+        "centro": [
+          -14.7,
+          18.0
+        ],
+        "bbox": [
+          -18.4,
+          -9.6,
+          10.2,
+          25.2
+        ],
+        "arestas": 293,
+        "cortado": false
+      },
+      {
+        "centro": [
+          -30.4,
+          10.7
+        ],
+        "bbox": [
+          -34.2,
+          -25.5,
+          4.6,
+          16.6
+        ],
+        "arestas": 269,
+        "cortado": false
+      }
+    ]
+  },
+  "cavilhas_xz": [
+    [
+      -33.61,
+      91.76
+    ],
+    [
+      37.39,
+      104.76
+    ],
+    [
+      -7.61,
+      142.76
+    ]
+  ],
+  "pontos_validos_cavilha": 2994,
+  "pecas": {
+    "base": {
+      "tris": 208130,
+      "non_manifold_edges": 0,
+      "boundary_edges": 0,
+      "watertight": true,
+      "volume_mm3": 50315.2,
+      "bbox_min": [
+        -45.29,
+        -41.71,
+        0.8
+      ],
+      "bbox_max": [
+        34.78,
+        32.79,
+        18.2
+      ],
+      "size_mm": [
+        80.07,
+        74.5,
+        17.4
+      ],
+      "tamanho_na_mesa_mm": [
+        80.07,
+        74.5,
+        17.4
+      ],
+      "area_em_balanco_mm2": 3
+    },
+    "corpo": {
+      "tris": 560588,
+      "non_manifold_edges": 0,
+      "boundary_edges": 0,
+      "watertight": true,
+      "volume_mm3": 53895.6,
+      "bbox_min": [
+        -31.38,
+        -33.73,
+        13.2
+      ],
+      "bbox_max": [
+        27.3,
+        9.48,
+        92.0
+      ],
+      "size_mm": [
+        58.68,
+        43.21,
+        78.8
+      ],
+      "tamanho_na_mesa_mm": [
+        58.68,
+        43.21,
+        78.8
+      ],
+      "area_em_balanco_mm2": 657
+    },
+    "cabeca_frente": {
+      "tris": 678566,
+      "non_manifold_edges": 0,
+      "boundary_edges": 0,
+      "watertight": true,
+      "volume_mm3": 157123.0,
+      "bbox_min": [
+        -47.43,
+        -35.51,
+        78.7
+      ],
+      "bbox_max": [
+        48.61,
+        10.0,
+        150.0
+      ],
+      "size_mm": [
+        96.04,
+        45.51,
+        71.3
+      ],
+      "tamanho_na_mesa_mm": [
+        96.04,
+        71.3,
+        45.51
+      ],
+      "area_em_balanco_mm2": 877
+    },
+    "cabeca_tras": {
+      "tris": 481912,
+      "non_manifold_edges": 0,
+      "boundary_edges": 0,
+      "watertight": true,
+      "volume_mm3": 86784.4,
+      "bbox_min": [
+        -48.61,
+        10.0,
+        75.76
+      ],
+      "bbox_max": [
+        43.82,
+        41.71,
+        149.37
+      ],
+      "size_mm": [
+        92.42,
+        31.71,
+        73.61
+      ],
+      "tamanho_na_mesa_mm": [
+        92.42,
+        73.61,
+        31.71
+      ],
+      "area_em_balanco_mm2": 242
+    },
+    "cavilha0": {
+      "tris": 188,
+      "non_manifold_edges": 0,
+      "boundary_edges": 0,
+      "watertight": true,
+      "volume_mm3": 125.3,
+      "bbox_min": [
+        -35.61,
+        5.0,
+        89.76
+      ],
+      "bbox_max": [
+        -31.61,
+        15.0,
+        93.76
+      ],
+      "size_mm": [
+        4.0,
+        10.0,
+        4.0
+      ]
+    },
+    "cavilhas": {
+      "tris": 640,
+      "non_manifold_edges": 0,
+      "boundary_edges": 0,
+      "watertight": true,
+      "volume_mm3": 475.4,
+      "bbox_min": [
+        -5.0,
+        -2.0,
+        0.0
+      ],
+      "bbox_max": [
+        5.0,
+        26.0,
+        3.6
+      ],
+      "size_mm": [
+        10.0,
+        28.0,
+        3.6
+      ]
+    }
+  },
+  "interferencias_mm3": {
+    "cabeca_frente x cabeca_tras": 0.0,
+    "cabeca_frente x corpo": 0.0,
+    "cabeca_tras x corpo": 0.0,
+    "corpo x base": 0.0,
+    "cabeca_frente x base": 0.0,
+    "cabeca_tras x base": 0.0,
+    "cavilha0 x cabeca_frente": 0.0,
+    "cavilha0 x cabeca_tras": 0.0,
+    "cavilha1 x cabeca_frente": 0.0,
+    "cavilha1 x cabeca_tras": 0.0,
+    "cavilha2 x cabeca_frente": 0.0,
+    "cavilha2 x cabeca_tras": 0.0
+  },
+  "fragmentos_descartados": [],
+  "nota_coordenadas": "medidas no sistema original do GLB; no STL montado tudo desce floor_trim mm (fundo em Z=0)",
+  "folga_vertical_min_mm": {
+    "cabeca (frente) sobre corpo": [
+      -0.0,
+      [
+        -10.4,
+        -5.7
+      ]
+    ],
+    "cabeca (tras) sobre corpo": "sem sobreposicao em planta",
+    "corpo sobre base": [
+      -0.0,
+      [
+        10.1,
+        -11.7
+      ]
+    ]
+  },
+  "centro_de_massa_montado_mm": [
+    -0.87,
+    -0.01,
+    87.03
+  ],
+  "volume_total_mm3": 348118.2,
+  "altura_montada_mm": 149.2,
+  "stl_para_montado": {
+    "base": [
+      [
+        1.0,
+        -0.0,
+        0.0,
+        -5.255
+      ],
+      [
+        -0.0,
+        1.0,
+        -0.0,
+        -4.46
+      ],
+      [
+        0.0,
+        -0.0,
+        1.0,
+        -0.0
+      ],
+      [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ]
+    ],
+    "corpo": [
+      [
+        1.0,
+        -0.0,
+        0.0,
+        -2.04
+      ],
+      [
+        -0.0,
+        1.0,
+        -0.0,
+        -12.125
+      ],
+      [
+        0.0,
+        -0.0,
+        1.0,
+        12.4
+      ],
+      [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ]
+    ],
+    "cabeca_frente": [
+      [
+        1.0,
+        -0.0,
+        0.0,
+        0.59
+      ],
+      [
+        -0.0,
+        -0.0,
+        -1.0,
+        9.999995
+      ],
+      [
+        0.0,
+        1.0,
+        -0.0,
+        113.550003
+      ],
+      [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ]
+    ],
+    "cabeca_tras": [
+      [
+        1.0,
+        -0.0,
+        0.0,
+        -2.395
+      ],
+      [
+        -0.0,
+        0.0,
+        1.0,
+        9.999991
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0,
+        111.764999
+      ],
+      [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ]
+    ]
+  }
+}

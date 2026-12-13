@@ -1,0 +1,8 @@
+# Arquivos temporarios do sistema e de programas
+Thumbs.db
+desktop.ini
+.DS_Store
+~$*
+*.tmp
+*.blend1
+__pycache__/

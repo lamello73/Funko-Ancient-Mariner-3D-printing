@@ -1,0 +1,408 @@
+{
+  "fonte": "AncientMariner_v10.glb",
+  "parametros": {
+    "floor_trim": 0.8,
+    "target_tris": 2000000,
+    "neck_z": 84.0,
+    "neck_region": [
+      -16,
+      13,
+      -16,
+      7
+    ],
+    "neck_pin": [
+      -1.2,
+      -4.4
+    ],
+    "neck_pin_r": 4.5,
+    "neck_pin_h": 8.0,
+    "neck_pin_root": 4.0,
+    "neck_flat": 3.3,
+    "feet_z": 13.2,
+    "feet_regions": [
+      [
+        1,
+        25,
+        -23,
+        9
+      ],
+      [
+        -32,
+        -9,
+        -24,
+        7
+      ]
+    ],
+    "foot_pins": [
+      [
+        11.5,
+        -4.5
+      ],
+      [
+        -18.0,
+        -6.0
+      ]
+    ],
+    "foot_pin_r": 2.5,
+    "foot_pin_h": 5.0,
+    "foot_pin_root": 2.0,
+    "clear": 0.25
+  },
+  "lacos_de_corte": {
+    "pescoco": [
+      {
+        "centro": [
+          -3.3,
+          15.7
+        ],
+        "bbox": [
+          -39.7,
+          37.7,
+          0.0,
+          32.1
+        ],
+        "arestas": 2772,
+        "cortado": false
+      },
+      {
+        "centro": [
+          4.1,
+          -25.1
+        ],
+        "bbox": [
+          -14.0,
+          19.5,
+          -32.5,
+          -15.4
+        ],
+        "arestas": 1373,
+        "cortado": false
+      },
+      {
+        "centro": [
+          34.2,
+          1.4
+        ],
+        "bbox": [
+          30.0,
+          37.9,
+          -3.4,
+          5.8
+        ],
+        "arestas": 290,
+        "cortado": false
+      },
+      {
+        "centro": [
+          -0.6,
+          -3.6
+        ],
+        "bbox": [
+          -15.1,
+          12.1,
+          -14.4,
+          6.0
+        ],
+        "arestas": 857,
+        "cortado": true
+      },
+      {
+        "centro": [
+          -13.9,
+          -22.7
+        ],
+        "bbox": [
+          -15.7,
+          -12.1,
+          -25.2,
+          -20.6
+        ],
+        "arestas": 113,
+        "cortado": false
+      },
+      {
+        "centro": [
+          -16.7,
+          -21.0
+        ],
+        "bbox": [
+          -18.8,
+          -14.7,
+          -23.9,
+          -18.1
+        ],
+        "arestas": 133,
+        "cortado": false
+      },
+      {
+        "centro": [
+          -19.2,
+          -18.5
+        ],
+        "bbox": [
+          -21.2,
+          -17.1,
+          -21.4,
+          -15.8
+        ],
+        "arestas": 131,
+        "cortado": false
+      },
+      {
+        "centro": [
+          -20.5,
+          -16.2
+        ],
+        "bbox": [
+          -20.5,
+          -20.4,
+          -16.3,
+          -16.2
+        ],
+        "arestas": 4,
+        "cortado": false
+      }
+    ],
+    "pes": [
+      {
+        "centro": [
+          6.1,
+          -30.0
+        ],
+        "bbox": [
+          3.9,
+          8.1,
+          -31.4,
+          -28.4
+        ],
+        "arestas": 87,
+        "cortado": false
+      },
+      {
+        "centro": [
+          14.4,
+          -9.2
+        ],
+        "bbox": [
+          1.7,
+          24.7,
+          -21.9,
+          8.3
+        ],
+        "arestas": 580,
+        "cortado": true
+      },
+      {
+        "centro": [
+          7.3,
+          18.4
+        ],
+        "bbox": [
+          2.9,
+          11.2,
+          13.5,
+          21.2
+        ],
+        "arestas": 168,
+        "cortado": false
+      },
+      {
+        "centro": [
+          8.3,
+          -32.5
+        ],
+        "bbox": [
+          7.4,
+          9.1,
+          -32.9,
+          -31.8
+        ],
+        "arestas": 36,
+        "cortado": false
+      },
+      {
+        "centro": [
+          -4.7,
+          22.7
+        ],
+        "bbox": [
+          -6.6,
+          -2.6,
+          21.9,
+          23.5
+        ],
+        "arestas": 58,
+        "cortado": false
+      },
+      {
+        "centro": [
+          -5.0,
+          -14.0
+        ],
+        "bbox": [
+          -7.4,
+          -3.1,
+          -16.4,
+          -11.0
+        ],
+        "arestas": 121,
+        "cortado": false
+      },
+      {
+        "centro": [
+          -20.7,
+          -11.3
+        ],
+        "bbox": [
+          -31.3,
+          -9.0,
+          -23.0,
+          5.9
+        ],
+        "arestas": 656,
+        "cortado": true
+      },
+      {
+        "centro": [
+          -14.7,
+          18.0
+        ],
+        "bbox": [
+          -18.4,
+          -9.6,
+          10.2,
+          25.2
+        ],
+        "arestas": 293,
+        "cortado": false
+      },
+      {
+        "centro": [
+          -30.4,
+          10.7
+        ],
+        "bbox": [
+          -34.2,
+          -25.5,
+          4.6,
+          16.6
+        ],
+        "arestas": 269,
+        "cortado": false
+      }
+    ]
+  },
+  "pecas": {
+    "base": {
+      "tris": 208130,
+      "non_manifold_edges": 0,
+      "boundary_edges": 0,
+      "watertight": true,
+      "volume_mm3": 50315.2,
+      "bbox_min": [
+        -45.29,
+        -41.71,
+        0.8
+      ],
+      "bbox_max": [
+        34.78,
+        32.79,
+        18.2
+      ],
+      "size_mm": [
+        80.07,
+        74.5,
+        17.4
+      ],
+      "deslocamento_aplicado_no_stl": [
+        5.26,
+        4.46,
+        -0.0
+      ]
+    },
+    "corpo": {
+      "tris": 560572,
+      "non_manifold_edges": 0,
+      "boundary_edges": 0,
+      "watertight": true,
+      "volume_mm3": 53910.1,
+      "bbox_min": [
+        -31.38,
+        -33.73,
+        13.2
+      ],
+      "bbox_max": [
+        27.3,
+        9.48,
+        92.0
+      ],
+      "size_mm": [
+        58.68,
+        43.21,
+        78.8
+      ],
+      "deslocamento_aplicado_no_stl": [
+        2.04,
+        12.12,
+        -12.4
+      ]
+    },
+    "cabeca": {
+      "tris": 1147046,
+      "non_manifold_edges": 0,
+      "boundary_edges": 0,
+      "watertight": true,
+      "volume_mm3": 244440.5,
+      "bbox_min": [
+        -48.61,
+        -35.51,
+        75.76
+      ],
+      "bbox_max": [
+        48.61,
+        41.71,
+        150.0
+      ],
+      "size_mm": [
+        97.21,
+        77.22,
+        74.24
+      ],
+      "deslocamento_aplicado_no_stl": [
+        -0.0,
+        -3.1,
+        -74.96
+      ]
+    }
+  },
+  "interferencias_mm3": {
+    "cabeca x corpo": 0.0,
+    "corpo x base": 0.0,
+    "cabeca x base": 0.0
+  },
+  "fragmentos_descartados": [],
+  "nota_coordenadas": "medidas no sistema original do GLB; nos STL tudo desce floor_trim mm (fundo em Z=0)",
+  "folga_vertical_min_mm": {
+    "cabeca sobre corpo": [
+      -0.0,
+      [
+        -10.4,
+        -5.7
+      ]
+    ],
+    "corpo sobre base": [
+      -0.0,
+      [
+        10.1,
+        -11.7
+      ]
+    ]
+  },
+  "centro_de_massa_montado_mm": [
+    -0.87,
+    0.0,
+    87.06
+  ],
+  "volume_total_mm3": 348665.7,
+  "altura_montada_mm": 149.2
+}

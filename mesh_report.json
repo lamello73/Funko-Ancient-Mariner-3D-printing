@@ -1,0 +1,128 @@
+{
+  "01_base_rochosa.stl": {
+    "watertight": true,
+    "triangles": 89024,
+    "bounds_mm": [
+      [
+        -40.2,
+        -30.8,
+        -1.2
+      ],
+      [
+        40.2,
+        30.8,
+        9.2
+      ]
+    ],
+    "voxel_pitch_mm": 0.5,
+    "seconds": 2.5
+  },
+  "02_corpo_pes.stl": {
+    "watertight": true,
+    "triangles": 110868,
+    "bounds_mm": [
+      [
+        -27.8,
+        -18.8,
+        5.2
+      ],
+      [
+        27.8,
+        10.2,
+        86.2
+      ]
+    ],
+    "voxel_pitch_mm": 0.5,
+    "seconds": 1.4
+  },
+  "03_cabeca.stl": {
+    "watertight": true,
+    "triangles": 152778,
+    "bounds_mm": [
+      [
+        -41.3,
+        -37.4,
+        72.5
+      ],
+      [
+        41.3,
+        30.2,
+        151.1
+      ]
+    ],
+    "voxel_pitch_mm": 0.65,
+    "seconds": 6.4
+  },
+  "04_olho_1.stl": {
+    "watertight": true,
+    "triangles": 8884,
+    "bounds_mm": [
+      [
+        -10.2,
+        -5.2,
+        -10.8
+      ],
+      [
+        10.2,
+        0.2,
+        10.8
+      ]
+    ],
+    "voxel_pitch_mm": 0.5,
+    "seconds": 0.3
+  },
+  "04_olho_2.stl": {
+    "watertight": true,
+    "triangles": 8884,
+    "bounds_mm": [
+      [
+        -10.2,
+        -5.2,
+        -10.8
+      ],
+      [
+        10.2,
+        0.2,
+        10.8
+      ]
+    ],
+    "voxel_pitch_mm": 0.5,
+    "seconds": 0.3
+  },
+  "05_albatroz.stl": {
+    "watertight": true,
+    "triangles": 34982,
+    "bounds_mm": [
+      [
+        -14.8,
+        -27.8,
+        21.8
+      ],
+      [
+        14.8,
+        -11.2,
+        80.2
+      ]
+    ],
+    "voxel_pitch_mm": 0.5,
+    "seconds": 0.3
+  },
+  "06_corda.stl": {
+    "watertight": true,
+    "triangles": 11062,
+    "bounds_mm": [
+      [
+        -16.2,
+        -20.8,
+        56.8
+      ],
+      [
+        14.8,
+        -8.8,
+        79.8
+      ]
+    ],
+    "voxel_pitch_mm": 0.5,
+    "seconds": 0.8
+  }
+}

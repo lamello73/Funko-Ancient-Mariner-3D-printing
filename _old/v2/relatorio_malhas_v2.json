@@ -1,0 +1,207 @@
+{
+  "parametros": {
+    "base_top": 12.0,
+    "neck_top": 88.0,
+    "neck_pin_r": 4.0,
+    "neck_pin_h": 10.0,
+    "neck_pin_flat": 3.0,
+    "foot_pin_r": 2.5,
+    "foot_pin_h": 5.0,
+    "foot_xy": [
+      [
+        -10.0,
+        -3.0
+      ],
+      [
+        10.0,
+        -3.0
+      ]
+    ],
+    "clear_pin": 0.25,
+    "eye_r": 9.5,
+    "eye_cyl": 2.5,
+    "eye_dome": 2.2,
+    "eye_clear": 0.2,
+    "eye_c": [
+      [
+        -15.5,
+        115.0
+      ],
+      [
+        15.5,
+        115.0
+      ]
+    ],
+    "rope_r": 1.9,
+    "rope_gap": 0.35,
+    "pocket_r": 20.0,
+    "pocket_h": 6.0
+  },
+  "pecas": {
+    "01_base_rochosa": {
+      "triangles": 240000,
+      "non_manifold_edges": 0,
+      "non_manifold_verts": 0,
+      "watertight": true,
+      "volume_mm3": 47643.5,
+      "centroid_mm": [
+        -0.23,
+        0.64,
+        6.65
+      ],
+      "bounds_mm": [
+        [
+          -44.2,
+          -37.66,
+          -0.0
+        ],
+        [
+          45.77,
+          36.7,
+          17.12
+        ]
+      ]
+    },
+    "02_corpo_pes": {
+      "triangles": 366836,
+      "non_manifold_edges": 0,
+      "non_manifold_verts": 0,
+      "watertight": true,
+      "volume_mm3": 52255.6,
+      "centroid_mm": [
+        -0.02,
+        -0.72,
+        51.76
+      ],
+      "bounds_mm": [
+        [
+          -31.47,
+          -16.9,
+          12.0
+        ],
+        [
+          31.47,
+          14.49,
+          98.0
+        ]
+      ]
+    },
+    "03_cabeca": {
+      "triangles": 520216,
+      "non_manifold_edges": 0,
+      "non_manifold_verts": 0,
+      "watertight": true,
+      "volume_mm3": 286277.6,
+      "centroid_mm": [
+        -0.1,
+        1.01,
+        120.52
+      ],
+      "bounds_mm": [
+        [
+          -44.71,
+          -36.62,
+          77.93
+        ],
+        [
+          44.75,
+          38.27,
+          156.36
+        ]
+      ]
+    },
+    "04_olho_1": {
+      "triangles": 6972,
+      "non_manifold_edges": 0,
+      "non_manifold_verts": 0,
+      "watertight": true,
+      "volume_mm3": 1018.9,
+      "centroid_mm": [
+        0.01,
+        -0.01,
+        1.87
+      ],
+      "bounds_mm": [
+        [
+          -9.5,
+          -9.5,
+          0.0
+        ],
+        [
+          9.5,
+          9.5,
+          4.7
+        ]
+      ]
+    },
+    "04_olho_2": {
+      "triangles": 6972,
+      "non_manifold_edges": 0,
+      "non_manifold_verts": 0,
+      "watertight": true,
+      "volume_mm3": 1018.9,
+      "centroid_mm": [
+        -0.01,
+        -0.01,
+        1.87
+      ],
+      "bounds_mm": [
+        [
+          -9.5,
+          -9.5,
+          0.0
+        ],
+        [
+          9.5,
+          9.5,
+          4.7
+        ]
+      ]
+    },
+    "05_albatroz_corda": {
+      "triangles": 200000,
+      "non_manifold_edges": 0,
+      "non_manifold_verts": 0,
+      "watertight": true,
+      "volume_mm3": 6135.6,
+      "centroid_mm": [
+        5.49,
+        -18.62,
+        55.84
+      ],
+      "bounds_mm": [
+        [
+          -14.75,
+          -31.87,
+          17.05
+        ],
+        [
+          15.76,
+          12.13,
+          84.28
+        ]
+      ]
+    }
+  },
+  "olhos_y_face": [
+    -28.5,
+    -28.5
+  ],
+  "interferencias_mm3": {
+    "cabeca x corpo": 0.0,
+    "albatroz_corda x corpo": 0.0,
+    "albatroz_corda x cabeca": 0.0,
+    "olho1 x cabeca": 0.0,
+    "olho2 x cabeca": 0.0,
+    "corpo x base": 0.0
+  },
+  "montagem": {
+    "volume_total_mm3": 394350.1,
+    "centro_de_massa_mm": [
+      -0.02,
+      0.28,
+      96.62
+    ],
+    "altura_total_mm": 156.4
+  }
+}
