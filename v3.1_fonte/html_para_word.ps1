@@ -1,6 +1,6 @@
 ﻿# Converte o HTML do LEIA-ME em documento Word (.docx e .doc) usando o Microsoft Word instalado.
-#   powershell -File html_para_word.ps1 <entrada.html> <pasta_imagens> <saida_sem_extensao> [pdf_de_conferencia]
-param([string]$Html, [string]$ImgDir, [string]$OutBase, [string]$Pdf = "")
+#   powershell -File html_para_word.ps1 <entrada.html> <pasta_imagens> <saida_sem_extensao> [pdf_de_conferencia] [texto_do_cabecalho]
+param([string]$Html, [string]$ImgDir, [string]$OutBase, [string]$Pdf = "", [string]$Header = "The Ancient Mariner — v3.1 para FDM (PLA)")
 $ErrorActionPreference = "Stop"
 
 $word = New-Object -ComObject Word.Application
@@ -68,7 +68,7 @@ try {
     # cabecalho e rodape
     $sec = $doc.Sections.Item(1)
     $hdr = $sec.Headers.Item(1).Range
-    $hdr.Text = "The Ancient Mariner — v3.1 para FDM (PLA)"
+    $hdr.Text = $Header
     $hdr.Font.Name = "Calibri"; $hdr.Font.Size = 8; $hdr.Font.Color = 0x808080; $hdr.ParagraphFormat.Alignment = 2
     [void]$sec.Footers.Item(1).PageNumbers.Add(1)
     $sec.Footers.Item(1).Range.Font.Name = "Calibri"; $sec.Footers.Item(1).Range.Font.Size = 9

@@ -74,10 +74,12 @@ Conferi a posição de cada suporte direto no G-code. As imagens estão em `prev
 **Opção B, pelo projeto (para ajustar antes):**
 1. No Anycubic Slicer Next, abra `AncientMariner_v4.2_KobraX_projeto.3mf`. A impressora, o filamento e o processo já vêm no arquivo.
 2. Confira as duas placas. As placas vêm **sem nome** de propósito, porque com nome a linha de comando do Slicer Next 2.0.0.7 trava. A placa 1 é a cabeça, e a placa 2 é corpo, base e cavilhas. Você pode dar nome a elas no programa.
-3. Ajustes opcionais:
-   - **Altura de camada adaptativa:** na frente da cabeça, selecione a peça e use "Altura de camada variável" → "Adaptativa". A testa e as bochechas ficam mais lisas. O tempo aumenta.
-   - **Bico de 0,25 mm:** se o Rodrigo tiver esse bico, troque a impressora para "Anycubic Kobra X 0.25 nozzle" só na placa 1. O cabelo e o rosto ficam bem mais definidos, mas a impressão leva várias vezes mais tempo.
+3. Se quiser, faça os ajustes opcionais descritos abaixo.
 4. Fatie e envie.
+
+**Ajustes opcionais:**
+- **Altura de camada adaptativa:** na frente da cabeça, selecione a peça e use "Altura de camada variável" → "Adaptativa". A testa e as bochechas ficam mais lisas. O tempo aumenta.
+- **Bico de 0,25 mm:** se o Rodrigo tiver esse bico, troque a impressora para "Anycubic Kobra X 0.25 nozzle" só na placa 1. O cabelo e o rosto ficam bem mais definidos, mas a impressão leva várias vezes mais tempo.
 
 O arquivo `…_fatiado.3mf` já vem fatiado: basta abrir no Slicer Next e enviar.
 

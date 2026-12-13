@@ -9,10 +9,12 @@ import sys, re, html
 argv = sys.argv[sys.argv.index("--") + 1:]
 src, dst = argv[0], argv[1]
 lines = open(src, encoding="utf-8").read().splitlines()
+TITLE = next((l[2:].strip() for l in lines if l.startswith("# ")), "LEIA-ME")
 
 
 def inline(t):
     t = t.replace("\\*", "\x00")
+    t = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", t)      # link vira so o texto (antes de separar o codigo)
     parts = re.split(r"(`[^`]+`)", t)
     out = []
     for p in parts:
@@ -81,7 +83,7 @@ th { background: #DCE4F2; font-weight: bold; }
 code { font-family: Consolas, monospace; font-size: 10pt; }
 pre { font-family: Consolas, monospace; font-size: 9pt; background: #F2F2F2; }
 """
-doc = ('<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><title>The Ancient Mariner — v3.1 para impressão FDM (PLA)</title>'
+doc = ('<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><title>' + html.escape(TITLE) + '</title>'
        f"<style>{css}</style></head><body>\n" + "\n".join(body) + "\n</body></html>")
 open(dst, "w", encoding="utf-8").write(doc)
 print("HTML OK", len(body), "blocos")
