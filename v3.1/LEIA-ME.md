@@ -49,7 +49,7 @@ Imprimir tudo numa placa só dá uma impressão longa. Você também pode mover 
 Para gerar o 3MF de novo:
 
 ```powershell
-& "C:\Program Files\Blender Foundation\Blender 5.3\blender.exe" -b --factory-startup -P _old\v3\v3_fonte\make_3mf_bambu.py -- v3.1
+& "C:\Program Files\Blender Foundation\Blender 5.3\blender.exe" -b --factory-startup -P v3.1_fonte\make_3mf_bambu.py -- v3.1
 ```
 
 ## Encaixes
@@ -115,10 +115,10 @@ Para gerar o 3MF de novo:
 ## Regenerar
 
 ```powershell
-& "C:\Program Files\Blender Foundation\Blender 5.3\blender.exe" -b --factory-startup -P _old\v3\v3_fonte\build_v31.py -- AncientMariner_v10.glb v3.1
+& "C:\Program Files\Blender Foundation\Blender 5.3\blender.exe" -b --factory-startup -P v3.1_fonte\build_v31.py -- AncientMariner_v10.glb v3.1
 ```
 ```powershell
-& "C:\Program Files\Blender Foundation\Blender 5.3\blender.exe" -b --factory-startup -P _old\v3\v3_fonte\render_v31.py -- v3.1
+& "C:\Program Files\Blender Foundation\Blender 5.3\blender.exe" -b --factory-startup -P v3.1_fonte\render_v31.py -- v3.1
 ```
 
 O primeiro comando gera tudo (cerca de 10 minutos; com `--quick` no final faz um teste rápido). O segundo refaz as imagens de prévia.

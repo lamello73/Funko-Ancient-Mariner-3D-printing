@@ -11,6 +11,7 @@ Pasta [`v3.1/`](v3.1/): STLs já orientados para a mesa, arquivo `AncientMariner
 | Pasta / arquivo | Conteúdo |
 |---|---|
 | **`v3.1/`** | **Versão atual**, para impressora de filamento: cabeça em duas metades com cavilhas, folgas de 0,30 mm |
+| `v3.1_fonte/` | Scripts que geram a v3.1: malhas (`build_v31.py`), imagens (`render_v31.py`), 3MF do Bambu Studio (`make_3mf_bambu.py`) e o LEIA-ME em Word (`md_para_html.py` + `html_para_word.ps1`) |
 | `AncientMariner_v10.glb` | Malha original gerada no Tripo3D (entrada da v3 e da v3.1) |
 | `Projeto.png`, `Projeto_Trip3D.png` | Conceito do personagem |
 | `referencias_ia/` | Imagens de referência para geradores de 3D por IA |
@@ -18,7 +19,7 @@ Pasta [`v3.1/`](v3.1/): STLs já orientados para a mesa, arquivo `AncientMariner
 | `LEIA-ME.md` | Guia da v1 |
 | `_old/` | Versões anteriores e scripts |
 | `_old/v3/` | Escultura do Tripo3D com encaixes de pescoço e pés, cabeça inteira |
-| `_old/v3/v3_fonte/` | Scripts do Blender que geram a v3 **e a v3.1**, as imagens, o 3MF e o documento Word |
+| `_old/v3/v3_fonte/` | Scripts do Blender que geram a v3 e suas imagens |
 | `_old/v2/`, `_old/v2_fonte/` | v2 procedural e seus scripts |
 | `_old/*.stl` | v1 procedural |
 
