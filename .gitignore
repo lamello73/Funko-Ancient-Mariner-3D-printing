@@ -6,3 +6,6 @@ desktop.ini
 *.tmp
 *.blend1
 __pycache__/
+
+# Relatorio que a linha de comando do fatiador deixa na pasta
+result.json
