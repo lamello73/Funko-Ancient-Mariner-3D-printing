@@ -82,13 +82,13 @@ Os dois pinos dos pés já impedem a rotação. A folga de 0,25 mm é boa para r
 ## Regenerar
 
 ```powershell
-& "C:\Program Files\Blender Foundation\Blender 5.3\blender.exe" -b --factory-startup -P v3_fonte\build_v3.py -- AncientMariner_v10.glb v3
+& "C:\Program Files\Blender Foundation\Blender 5.3\blender.exe" -b --factory-startup -P _old\v3\v3_fonte\build_v3.py -- AncientMariner_v10.glb _old\v3
 ```
 ```powershell
-& "C:\Program Files\Blender Foundation\Blender 5.3\blender.exe" -b --factory-startup -P v3_fonte\build_v3.py -- AncientMariner_v10.glb v3 --quick
+& "C:\Program Files\Blender Foundation\Blender 5.3\blender.exe" -b --factory-startup -P _old\v3\v3_fonte\build_v3.py -- AncientMariner_v10.glb _old\v3 --quick
 ```
 ```powershell
-& "C:\Program Files\Blender Foundation\Blender 5.3\blender.exe" -b --factory-startup -P v3_fonte\render_v3.py -- v3
+& "C:\Program Files\Blender Foundation\Blender 5.3\blender.exe" -b --factory-startup -P _old\v3\v3_fonte\render_v3.py -- _old\v3
 ```
 
 O primeiro comando gera tudo (leva cerca de 5 a 10 minutos). O segundo, com `--quick`, é um teste rápido com malha leve. O terceiro refaz as imagens de prévia.

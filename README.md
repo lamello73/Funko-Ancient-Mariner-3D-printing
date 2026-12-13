@@ -10,18 +10,20 @@ Pasta [`v3.1/`](v3.1/): STLs já orientados para a mesa, arquivo `AncientMariner
 
 | Pasta / arquivo | Conteúdo |
 |---|---|
-| `v3.1/` | Versão para impressora de filamento: cabeça em duas metades com cavilhas, folgas de 0,30 mm |
-| `v3/` | Escultura do Tripo3D com engenharia de encaixes (pinos do pescoço e dos pés) |
-| `v3_fonte/` | Scripts do Blender que geram a v3 e a v3.1, as imagens, o 3MF e o documento Word |
-| `AncientMariner_v10.glb` | Malha original gerada no Tripo3D (entrada da v3) |
+| **`v3.1/`** | **Versão atual**, para impressora de filamento: cabeça em duas metades com cavilhas, folgas de 0,30 mm |
+| `AncientMariner_v10.glb` | Malha original gerada no Tripo3D (entrada da v3 e da v3.1) |
 | `Projeto.png`, `Projeto_Trip3D.png` | Conceito do personagem |
 | `referencias_ia/` | Imagens de referência para geradores de 3D por IA |
 | `comparacao/` | Comparações entre v1 e v2 |
-| `_old/` | Versões antigas (v1 procedural e v2) |
 | `LEIA-ME.md` | Guia da v1 |
+| `_old/` | Versões anteriores e scripts |
+| `_old/v3/` | Escultura do Tripo3D com encaixes de pescoço e pés, cabeça inteira |
+| `_old/v3/v3_fonte/` | Scripts do Blender que geram a v3 **e a v3.1**, as imagens, o 3MF e o documento Word |
+| `_old/v2/`, `_old/v2_fonte/` | v2 procedural e seus scripts |
+| `_old/*.stl` | v1 procedural |
 
 Os arquivos `.stl`, `.glb` e `.3mf` ficam no **Git LFS**. Para clonar com as malhas: instale o Git LFS e rode `git lfs install` antes do `git clone`.
 
 ## Regenerar
 
-Os scripts rodam no Blender 5.3 em modo sem janela. Os comandos estão no LEIA-ME de cada versão.
+Os scripts rodam no Blender 5.3 em modo sem janela, a partir da raiz do projeto. Os comandos estão no LEIA-ME de cada versão.
